@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seu Aniversário na NASA APOD</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-gradient"></div>
+    <main class="app">
+      <header class="header">
+        <h1>Seu aniversário pelo olhar da <span>NASA</span></h1>
+        <p>Veja a foto astronômica do dia do seu nascimento (APOD).</p>
+      </header>
+
+      <section class="card">
+        <form id="apod-form" class="form">
+          <label for="birthdate">Data de nascimento</label>
+          <input
+            type="date"
+            id="birthdate"
+            name="birthdate"
+            required
+            max=""
+          />
+          <button type="submit" id="submit-btn">Ver foto</button>
+        </form>
+
+        <div id="feedback" class="feedback hidden"></div>
+
+        <section id="result" class="result hidden">
+          <div class="media-wrapper">
+            <img id="apod-image" alt="Imagem do dia da NASA" class="media hidden" />
+            <iframe
+              id="apod-video"
+              class="media hidden"
+              frameborder="0"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="result-text">
+            <h2 id="apod-title"></h2>
+            <p id="apod-date"></p>
+            <p id="apod-description"></p>
+          </div>
+        </section>
+      </section>
+
+      <footer class="footer">
+        <span>Dados fornecidos pela NASA APOD API.</span>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
